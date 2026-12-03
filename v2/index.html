@@ -321,9 +321,14 @@
             <text x="184" y="397" font-size="9" fill="#8e44ad" font-weight="700">FLAT</text>
             <text x="184" y="409" font-size="9" fill="#8e44ad" font-weight="700">BAR 2</text>
 
-            <!-- KICKER 1 — fora (esq), abaixo das flat bars -->
-            <rect x="102" y="448" width="34" height="26" rx="4" fill="#e67e22" stroke="white" stroke-width="1.5"/>
-            <text x="96" y="444" text-anchor="end" font-size="9" fill="#e67e22" font-weight="700">KICKER 1</text>
+            <!-- KICKER 1 — fora (esq), abaixo das flat bars — CLICÁVEL -->
+            <g class="obstaculo-clicavel" onclick="abrirZoom('kicker1')" style="cursor:pointer">
+              <rect x="102" y="448" width="34" height="26" rx="4" fill="#e67e22" stroke="white" stroke-width="1.5"/>
+              <text x="96" y="444" text-anchor="end" font-size="9" fill="#e67e22" font-weight="700">KICKER 1</text>
+              <!-- ícone lupa -->
+              <circle cx="145" cy="449" r="7" fill="white" fill-opacity="0.9" stroke="#e67e22" stroke-width="1.2"/>
+              <text x="145" y="453" text-anchor="middle" font-size="8" fill="#e67e22">🔍</text>
+            </g>
 
             <!-- DOCK START — fora (esq), abaixo do kicker 1 -->
             <rect x="18" y="490" width="90" height="26" rx="5" fill="#1a2e44" stroke="white" stroke-width="1.5"/>
@@ -664,8 +669,18 @@
     </div>
   </footer>
 
+  <!-- MODAL DE ZOOM -->
+  <div class="zoom-overlay" id="zoom-overlay" onclick="fecharZoom()">
+    <div class="zoom-modal" onclick="event.stopPropagation()">
+      <button class="zoom-fechar" onclick="fecharZoom()">✕</button>
+      <div class="zoom-titulo" id="zoom-titulo"></div>
+      <div class="zoom-corpo" id="zoom-corpo"></div>
+      <div class="zoom-dica" id="zoom-dica"></div>
+    </div>
+  </div>
+
   <script>
-    // Sumário mobile toggle
+    // ── Sumário mobile toggle ──────────────────────────────────────
     function toggleToc() {
       const toc = document.getElementById('toc');
       const btn = document.querySelector('.toc-toggle');
@@ -673,7 +688,6 @@
       btn.setAttribute('aria-expanded', open);
     }
 
-    // Fecha o toc ao clicar num link (mobile)
     document.querySelectorAll('.toc-link').forEach(link => {
       link.addEventListener('click', () => {
         const toc = document.getElementById('toc');
@@ -684,10 +698,8 @@
       });
     });
 
-    // Destaca o link ativo no sumário conforme scroll
     const chapters = document.querySelectorAll('.chapter');
     const tocLinks = document.querySelectorAll('.toc-link');
-
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -697,8 +709,134 @@
         }
       });
     }, { rootMargin: '-20% 0px -70% 0px' });
-
     chapters.forEach(ch => observer.observe(ch));
+
+    // ── Zooms ──────────────────────────────────────────────────────
+    const zooms = {
+      kicker1: {
+        titulo: '🔍 Kicker 1 — abordagem',
+        dica: `
+          <strong>Sequência:</strong>
+          Desça pela lateral esquerda mantendo o cabo tenso (x=155) →
+          uns 5 metros antes do kicker faça uma pequena cavada heelside (peso no calcanhar, prancha inclina para fora) →
+          solte a cavada e entre neutro na subida →
+          solte uma mão ao subir para manter os ombros alinhados →
+          olha pra frente no ar.
+        `,
+        svg: `
+          <svg viewBox="0 0 340 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block">
+
+            <!-- Fundo água -->
+            <rect width="340" height="380" fill="#d6eeff" rx="10"/>
+
+            <!-- Cabo lateral esquerda — linha vertical de referência -->
+            <line x1="160" y1="20" x2="160" y2="380"
+                  stroke="#1a6fbb" stroke-width="2.5" stroke-dasharray="8 4" opacity="0.5"/>
+            <text x="164" y="30" font-size="10" fill="#1a6fbb" opacity="0.6">cabo</text>
+
+            <!-- Label "fora da pista" / "dentro da pista" -->
+            <text x="80"  y="52" text-anchor="middle" font-size="9" fill="#1a6fbb" opacity="0.45">← fora</text>
+            <text x="240" y="52" text-anchor="middle" font-size="9" fill="#1a6fbb" opacity="0.45">dentro →</text>
+
+            <!-- ── TRAJETO DO RIDER ──────────────────────────────── -->
+
+            <!-- 1. Descida pelo cabo (reta, antes da cavada) -->
+            <path d="M 160 30 L 160 190"
+                  stroke="#27ae60" stroke-width="2.5" fill="none"
+                  marker-end="url(#seta-verde)"/>
+
+            <!-- 2. Cavada heelside: curva saindo para esquerda (fora) -->
+            <path d="M 160 190 Q 115 230 102 265"
+                  stroke="#e67e22" stroke-width="2.5" fill="none" stroke-dasharray="6 3"
+                  marker-end="url(#seta-laranja)"/>
+
+            <!-- 3. Entrada neutra no kicker -->
+            <path d="M 102 265 L 119 288"
+                  stroke="#27ae60" stroke-width="2.5" fill="none"
+                  marker-end="url(#seta-verde)"/>
+
+            <!-- Definição das setas -->
+            <defs>
+              <marker id="seta-verde" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+                <path d="M0,0 L0,6 L8,3 z" fill="#27ae60"/>
+              </marker>
+              <marker id="seta-laranja" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+                <path d="M0,0 L0,6 L8,3 z" fill="#e67e22"/>
+              </marker>
+            </defs>
+
+            <!-- ── PRANCHA (retângulo inclinado no ponto de cavada) ── -->
+            <!-- Posicionada onde começa a cavada, inclinada ~20° heelside -->
+            <g transform="translate(160,190) rotate(-20)">
+              <!-- corpo da prancha -->
+              <rect x="-22" y="-6" width="44" height="12" rx="5"
+                    fill="#1a2e44" stroke="white" stroke-width="1.5"/>
+              <!-- nariz -->
+              <ellipse cx="22" cy="0" rx="6" ry="6" fill="#1a2e44" stroke="white" stroke-width="1.5"/>
+              <!-- pés (bindings) -->
+              <rect x="-14" y="-4" width="8" height="8" rx="2" fill="#ff6b35" opacity="0.9"/>
+              <rect x="4"   y="-4" width="8" height="8" rx="2" fill="#ff6b35" opacity="0.9"/>
+            </g>
+
+            <!-- ── MARCADORES ──────────────────────────────────────── -->
+
+            <!-- Ponto de início da cavada -->
+            <circle cx="160" cy="190" r="6" fill="#e67e22" stroke="white" stroke-width="2"/>
+            <text x="167" y="187" font-size="10" fill="#e67e22" font-weight="700">cavada aqui</text>
+            <text x="167" y="199" font-size="9"  fill="#9a6800">~5m antes</text>
+
+            <!-- Label tipo de cavada -->
+            <rect x="12" y="210" width="82" height="28" rx="6" fill="#fff3e0" stroke="#e67e22" stroke-width="1.2"/>
+            <text x="53" y="223" text-anchor="middle" font-size="10" fill="#e67e22" font-weight="700">heelside</text>
+            <text x="53" y="234" text-anchor="middle" font-size="9"  fill="#9a6800">peso no calcanhar</text>
+
+            <!-- Ponto "entra neutro" -->
+            <circle cx="102" cy="265" r="5" fill="#27ae60" stroke="white" stroke-width="2"/>
+            <text x="108" y="262" font-size="10" fill="#27ae60" font-weight="700">solta cavada</text>
+            <text x="108" y="274" font-size="9"  fill="#2d7a2d">entra neutro</text>
+
+            <!-- ── KICKER 1 (destino) ─────────────────────────────── -->
+            <rect x="90" y="288" width="50" height="36" rx="5"
+                  fill="#e67e22" stroke="white" stroke-width="2.5"/>
+            <!-- rampa interna (triângulo indicando inclinação) -->
+            <polygon points="92,322 140,322 140,290" fill="rgba(255,255,255,0.15)"/>
+            <text x="115" y="308" text-anchor="middle" font-size="11" fill="white" font-weight="800">KICKER 1</text>
+
+            <!-- Label "uma mão" -->
+            <rect x="155" y="288" width="90" height="36" rx="6" fill="#e8f4ff" stroke="#1a6fbb" stroke-width="1.2"/>
+            <text x="200" y="303" text-anchor="middle" font-size="10" fill="#1a6fbb" font-weight="700">solte uma mão</text>
+            <text x="200" y="316" text-anchor="middle" font-size="9"  fill="#4a6080">ombros alinhados</text>
+
+            <!-- Legenda trajeto -->
+            <rect x="10" y="338" width="320" height="34" rx="6" fill="white" opacity="0.85"/>
+            <line x1="20" y1="352" x2="50" y2="352" stroke="#27ae60" stroke-width="2.5"/>
+            <text x="56" y="356" font-size="10" fill="#1a2e44">trajeto neutro</text>
+            <line x1="140" y1="352" x2="170" y2="352" stroke="#e67e22" stroke-width="2.5" stroke-dasharray="5 3"/>
+            <text x="176" y="356" font-size="10" fill="#1a2e44">cavada heelside</text>
+            <text x="12" y="368" font-size="9" fill="#6a85a0">sentido: de cima pra baixo pela lateral esquerda</text>
+          </svg>
+        `
+      }
+    };
+
+    function abrirZoom(id) {
+      const z = zooms[id];
+      if (!z) return;
+      document.getElementById('zoom-titulo').textContent = z.titulo;
+      document.getElementById('zoom-corpo').innerHTML = z.svg;
+      document.getElementById('zoom-dica').innerHTML = z.dica;
+      document.getElementById('zoom-overlay').classList.add('ativo');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function fecharZoom() {
+      document.getElementById('zoom-overlay').classList.remove('ativo');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') fecharZoom();
+    });
   </script>
 
 </body>
