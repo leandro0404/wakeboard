@@ -761,9 +761,9 @@
                   stroke="#27ae60" stroke-width="2.5" fill="none"
                   marker-end="url(#seta-verde)"/>
 
-            <!-- 2. Cavada heelside: curva suave saindo do cabo para a esquerda, direto ao kicker -->
-            <!-- Sai de (190,230) curva para (130,170) com controle em (170,200) -->
-            <path d="M 190 230 Q 165 195 130 170"
+            <!-- 2. Cavada heelside: curva suave progressiva saindo do cabo para a esquerda -->
+            <!-- Começa quase reta, abre gradualmente — Q com ponto de controle próximo ao cabo -->
+            <path d="M 190 230 Q 183 205 130 170"
                   stroke="#e67e22" stroke-width="2.5" fill="none" stroke-dasharray="6 3"
                   marker-end="url(#seta-laranja)"/>
 
@@ -773,8 +773,8 @@
                   marker-end="url(#seta-verde)"/>
 
             <!-- ── PRANCHA no ponto de início da cavada ───────────── -->
-            <!-- Em (190,230), inclinada ~15° para esquerda (heelside) -->
-            <g transform="translate(190,230) rotate(-15)">
+            <!-- Quase reta, inclinação leve — cavada ainda começando -->
+            <g transform="translate(190,230) rotate(-6)">
               <rect x="-22" y="-5" width="44" height="11" rx="5"
                     fill="#1a2e44" stroke="white" stroke-width="1.5"/>
               <ellipse cx="-22" cy="0" rx="5" ry="5" fill="#1a2e44" stroke="white" stroke-width="1.5"/>
