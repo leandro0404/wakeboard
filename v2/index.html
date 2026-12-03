@@ -717,45 +717,15 @@
         titulo: '🔍 Kicker 1 — abordagem',
         dica: `
           <strong>Sequência:</strong>
-          Desça pela lateral esquerda mantendo o cabo tenso (x=155) →
-          uns 5 metros antes do kicker faça uma pequena cavada heelside (peso no calcanhar, prancha inclina para fora) →
+          Suba pela lateral esquerda mantendo o cabo tenso →
+          uns 5 metros antes do kicker faça uma pequena cavada heelside (peso no calcanhar, prancha inclina para fora/esquerda) →
           solte a cavada e entre neutro na subida →
           solte uma mão ao subir para manter os ombros alinhados →
           olha pra frente no ar.
         `,
         svg: `
-          <svg viewBox="0 0 340 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block">
+          <svg viewBox="0 0 320 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block">
 
-            <!-- Fundo água -->
-            <rect width="340" height="380" fill="#d6eeff" rx="10"/>
-
-            <!-- Cabo lateral esquerda — linha vertical de referência -->
-            <line x1="160" y1="20" x2="160" y2="380"
-                  stroke="#1a6fbb" stroke-width="2.5" stroke-dasharray="8 4" opacity="0.5"/>
-            <text x="164" y="30" font-size="10" fill="#1a6fbb" opacity="0.6">cabo</text>
-
-            <!-- Label "fora da pista" / "dentro da pista" -->
-            <text x="80"  y="52" text-anchor="middle" font-size="9" fill="#1a6fbb" opacity="0.45">← fora</text>
-            <text x="240" y="52" text-anchor="middle" font-size="9" fill="#1a6fbb" opacity="0.45">dentro →</text>
-
-            <!-- ── TRAJETO DO RIDER ──────────────────────────────── -->
-
-            <!-- 1. Descida pelo cabo (reta, antes da cavada) -->
-            <path d="M 160 30 L 160 190"
-                  stroke="#27ae60" stroke-width="2.5" fill="none"
-                  marker-end="url(#seta-verde)"/>
-
-            <!-- 2. Cavada heelside: curva saindo para esquerda (fora) -->
-            <path d="M 160 190 Q 115 230 102 265"
-                  stroke="#e67e22" stroke-width="2.5" fill="none" stroke-dasharray="6 3"
-                  marker-end="url(#seta-laranja)"/>
-
-            <!-- 3. Entrada neutra no kicker -->
-            <path d="M 102 265 L 119 288"
-                  stroke="#27ae60" stroke-width="2.5" fill="none"
-                  marker-end="url(#seta-verde)"/>
-
-            <!-- Definição das setas -->
             <defs>
               <marker id="seta-verde" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
                 <path d="M0,0 L0,6 L8,3 z" fill="#27ae60"/>
@@ -765,55 +735,87 @@
               </marker>
             </defs>
 
-            <!-- ── PRANCHA (retângulo inclinado no ponto de cavada) ── -->
-            <!-- Posicionada onde começa a cavada, inclinada ~20° heelside -->
-            <g transform="translate(160,190) rotate(-20)">
-              <!-- corpo da prancha -->
-              <rect x="-22" y="-6" width="44" height="12" rx="5"
+            <!-- Fundo água -->
+            <rect width="320" height="400" fill="#d6eeff" rx="10"/>
+
+            <!-- Cabo — linha vertical de referência, rider sobe de baixo pra cima (y 380→100) -->
+            <!-- Cabo está à direita do kicker, em x=190 -->
+            <line x1="190" y1="20" x2="190" y2="390"
+                  stroke="#1a6fbb" stroke-width="2" stroke-dasharray="8 4" opacity="0.45"/>
+            <text x="194" y="34" font-size="10" fill="#1a6fbb" opacity="0.55">cabo</text>
+
+            <!-- Labels fora/dentro -->
+            <text x="95"  y="55" text-anchor="middle" font-size="9" fill="#1a6fbb" opacity="0.4">← fora da pista</text>
+            <text x="255" y="55" text-anchor="middle" font-size="9" fill="#1a6fbb" opacity="0.4">dentro →</text>
+
+            <!-- Seta de direção do sentido (subindo) -->
+            <text x="194" y="380" font-size="11" fill="#1a6fbb" opacity="0.5">↑</text>
+            <text x="194" y="368" font-size="11" fill="#1a6fbb" opacity="0.5">↑</text>
+            <text x="216" y="385" font-size="9" fill="#1a6fbb" opacity="0.5">sentido</text>
+
+            <!-- ── TRAJETO DO RIDER (sobe de baixo pra cima) ──────── -->
+
+            <!-- 1. Trecho inicial: subindo reto pelo cabo (y 370→230) -->
+            <path d="M 190 370 L 190 230"
+                  stroke="#27ae60" stroke-width="2.5" fill="none"
+                  marker-end="url(#seta-verde)"/>
+
+            <!-- 2. Cavada heelside: curva suave saindo do cabo para a esquerda, direto ao kicker -->
+            <!-- Sai de (190,230) curva para (130,170) com controle em (170,200) -->
+            <path d="M 190 230 Q 165 195 130 170"
+                  stroke="#e67e22" stroke-width="2.5" fill="none" stroke-dasharray="6 3"
+                  marker-end="url(#seta-laranja)"/>
+
+            <!-- 3. Entrada neutra no kicker (130,170) → topo do kicker (130,148) -->
+            <path d="M 130 170 L 130 150"
+                  stroke="#27ae60" stroke-width="2.5" fill="none"
+                  marker-end="url(#seta-verde)"/>
+
+            <!-- ── PRANCHA no ponto de início da cavada ───────────── -->
+            <!-- Em (190,230), inclinada ~15° para esquerda (heelside) -->
+            <g transform="translate(190,230) rotate(-15)">
+              <rect x="-22" y="-5" width="44" height="11" rx="5"
                     fill="#1a2e44" stroke="white" stroke-width="1.5"/>
-              <!-- nariz -->
-              <ellipse cx="22" cy="0" rx="6" ry="6" fill="#1a2e44" stroke="white" stroke-width="1.5"/>
-              <!-- pés (bindings) -->
-              <rect x="-14" y="-4" width="8" height="8" rx="2" fill="#ff6b35" opacity="0.9"/>
-              <rect x="4"   y="-4" width="8" height="8" rx="2" fill="#ff6b35" opacity="0.9"/>
+              <ellipse cx="-22" cy="0" rx="5" ry="5" fill="#1a2e44" stroke="white" stroke-width="1.5"/>
+              <rect x="-14" y="-3" width="8" height="7" rx="2" fill="#ff6b35" opacity="0.9"/>
+              <rect x="4"   y="-3" width="8" height="7" rx="2" fill="#ff6b35" opacity="0.9"/>
             </g>
 
             <!-- ── MARCADORES ──────────────────────────────────────── -->
 
-            <!-- Ponto de início da cavada -->
-            <circle cx="160" cy="190" r="6" fill="#e67e22" stroke="white" stroke-width="2"/>
-            <text x="167" y="187" font-size="10" fill="#e67e22" font-weight="700">cavada aqui</text>
-            <text x="167" y="199" font-size="9"  fill="#9a6800">~5m antes</text>
+            <!-- Ponto início cavada -->
+            <circle cx="190" cy="230" r="6" fill="#e67e22" stroke="white" stroke-width="2"/>
+            <rect x="198" y="216" width="88" height="30" rx="5" fill="#fff3e0" stroke="#e67e22" stroke-width="1.2"/>
+            <text x="242" y="228" text-anchor="middle" font-size="10" fill="#e67e22" font-weight="700">cavada heelside</text>
+            <text x="242" y="240" text-anchor="middle" font-size="9"  fill="#9a6800">~5m antes · calcanhar</text>
 
-            <!-- Label tipo de cavada -->
-            <rect x="12" y="210" width="82" height="28" rx="6" fill="#fff3e0" stroke="#e67e22" stroke-width="1.2"/>
-            <text x="53" y="223" text-anchor="middle" font-size="10" fill="#e67e22" font-weight="700">heelside</text>
-            <text x="53" y="234" text-anchor="middle" font-size="9"  fill="#9a6800">peso no calcanhar</text>
+            <!-- Ponto solta cavada / entra neutro -->
+            <circle cx="130" cy="170" r="5" fill="#27ae60" stroke="white" stroke-width="2"/>
+            <text x="138" y="167" font-size="10" fill="#27ae60" font-weight="700">solta cavada</text>
+            <text x="138" y="179" font-size="9"  fill="#2d7a2d">entra neutro</text>
 
-            <!-- Ponto "entra neutro" -->
-            <circle cx="102" cy="265" r="5" fill="#27ae60" stroke="white" stroke-width="2"/>
-            <text x="108" y="262" font-size="10" fill="#27ae60" font-weight="700">solta cavada</text>
-            <text x="108" y="274" font-size="9"  fill="#2d7a2d">entra neutro</text>
-
-            <!-- ── KICKER 1 (destino) ─────────────────────────────── -->
-            <rect x="90" y="288" width="50" height="36" rx="5"
+            <!-- ── KICKER 1 ─────────────────────────────────────────── -->
+            <!-- Obstáculo vertical (rider sobe, kicker é uma rampa) -->
+            <rect x="105" y="100" width="50" height="48" rx="5"
                   fill="#e67e22" stroke="white" stroke-width="2.5"/>
-            <!-- rampa interna (triângulo indicando inclinação) -->
-            <polygon points="92,322 140,322 140,290" fill="rgba(255,255,255,0.15)"/>
-            <text x="115" y="308" text-anchor="middle" font-size="11" fill="white" font-weight="800">KICKER 1</text>
+            <!-- rampa interna -->
+            <polygon points="107,146 155,146 155,102" fill="rgba(255,255,255,0.15)"/>
+            <text x="130" y="122" text-anchor="middle" font-size="10" fill="white" font-weight="800">KICKER</text>
+            <text x="130" y="136" text-anchor="middle" font-size="10" fill="white" font-weight="800">1</text>
 
-            <!-- Label "uma mão" -->
-            <rect x="155" y="288" width="90" height="36" rx="6" fill="#e8f4ff" stroke="#1a6fbb" stroke-width="1.2"/>
-            <text x="200" y="303" text-anchor="middle" font-size="10" fill="#1a6fbb" font-weight="700">solte uma mão</text>
-            <text x="200" y="316" text-anchor="middle" font-size="9"  fill="#4a6080">ombros alinhados</text>
+            <!-- Dica uma mão -->
+            <rect x="162" y="100" width="90" height="30" rx="5" fill="#e8f4ff" stroke="#1a6fbb" stroke-width="1.2"/>
+            <text x="207" y="114" text-anchor="middle" font-size="10" fill="#1a6fbb" font-weight="700">solte uma mão</text>
+            <text x="207" y="126" text-anchor="middle" font-size="9"  fill="#4a6080">ombros alinhados</text>
 
-            <!-- Legenda trajeto -->
-            <rect x="10" y="338" width="320" height="34" rx="6" fill="white" opacity="0.85"/>
-            <line x1="20" y1="352" x2="50" y2="352" stroke="#27ae60" stroke-width="2.5"/>
-            <text x="56" y="356" font-size="10" fill="#1a2e44">trajeto neutro</text>
-            <line x1="140" y1="352" x2="170" y2="352" stroke="#e67e22" stroke-width="2.5" stroke-dasharray="5 3"/>
-            <text x="176" y="356" font-size="10" fill="#1a2e44">cavada heelside</text>
-            <text x="12" y="368" font-size="9" fill="#6a85a0">sentido: de cima pra baixo pela lateral esquerda</text>
+            <!-- ── LEGENDA ─────────────────────────────────────────── -->
+            <rect x="8" y="345" width="304" height="46" rx="6" fill="white" opacity="0.88"/>
+            <line x1="16" y1="360" x2="44" y2="360" stroke="#27ae60" stroke-width="2.5"/>
+            <text x="50" y="364" font-size="10" fill="#1a2e44">neutro / pelo cabo</text>
+            <line x1="160" y1="360" x2="188" y2="360" stroke="#e67e22" stroke-width="2.5" stroke-dasharray="5 3"/>
+            <text x="194" y="364" font-size="10" fill="#1a2e44">cavada heelside</text>
+            <text x="16" y="382" font-size="9" fill="#6a85a0">sentido: subindo pela lateral esquerda (T1 → T2)</text>
+
           </svg>
         `
       }
