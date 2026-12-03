@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canibal Wake Crew — Guia CBL v2</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-inner">
+      <div class="header-brand">
+        <img src="../canibal.jpeg" alt="Canibal Wake Crew" class="header-logo" />
+        <div>
+          <h1>Canibal Wake Crew</h1>
+          <p class="subtitle">Guia CBL — Sports &amp; Adventure · EST. 2026</p>
+        </div>
+      </div>
+      <a href="../index.html" class="v1-link">← Versão 1</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h2>Canibal Wake Crew</h2>
+        <p>Circuito fechado · Sentido horário · 5 torres · CBL<br>
+        Tudo que você precisa saber para começar do zero.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LAYOUT PRINCIPAL: sumário + conteúdo -->
+  <div class="layout">
+
+    <!-- SUMÁRIO (fixo no desktop, collapse no mobile) -->
+    <aside class="sidebar">
+      <button class="toc-toggle" onclick="toggleToc()" aria-expanded="false">
+        <span class="toc-toggle-icon">☰</span> Sumário
+      </button>
+      <nav class="toc" id="toc">
+        <p class="toc-label">SUMÁRIO</p>
+        <ol>
+          <li><a href="#intro" class="toc-link">Introdução ao esporte</a></li>
+          <li><a href="#equipamento" class="toc-link">Equipamento</a></li>
+          <li><a href="#start" class="toc-link">Primeiros passos &amp; Dock Start</a></li>
+          <li><a href="#pista" class="toc-link">A pista CBL</a></li>
+          <li><a href="#tecnica" class="toc-link">Técnica</a></li>
+          <li><a href="#seguranca" class="toc-link">Segurança</a></li>
+          <li><a href="#canais" class="toc-link">Para aprender mais</a></li>
+        </ol>
+      </nav>
+    </aside>
+
+    <!-- CONTEÚDO -->
+    <main class="content">
+
+      <!-- ===== CAP 1: INTRODUÇÃO ===== -->
+      <article id="intro" class="chapter">
+        <div class="chapter-header">
+          <span class="chapter-num">1</span>
+          <div>
+            <h2>Introdução ao esporte</h2>
+            <p class="chapter-sub">O que é wakeboard e como funciona no cabo</p>
+          </div>
+        </div>
+
+        <p class="lead">Wakeboard no cabo elétrico (cable park) é diferente do wake a motor: em vez de um barco, um circuito de cabos movidos por um motor puxa o rider ao longo de uma pista com torres. Sem barco, sem ondas — só você, a prancha e o cabo.</p>
+
+        <div class="info-block">
+          <h3>Como funciona o CBL</h3>
+          <p>O circuito é fechado, sentido horário, com 5 torres de cabo. Você sai do dock start, o cabo te puxa, e você percorre a pista passando pelas torres e pelos obstáculos espalhados pelo trajeto. A velocidade é constante — você não controla a aceleração, só a postura.</p>
+        </div>
+
+        <h3 class="section-title">Regular ou Goofy?</h3>
+        <div class="two-cols">
+          <div class="stance-card regular">
+            <div class="stance-icon">🦶</div>
+            <h4>Regular</h4>
+            <p>Pé esquerdo na frente. É a posição mais comum. Se você chuta uma bola com o pé direito, o esquerdo fica na frente — provavelmente é Regular.</p>
+          </div>
+          <div class="stance-card goofy">
+            <div class="stance-icon">🦶</div>
+            <h4>Goofy</h4>
+            <p>Pé direito na frente. Menos comum, mas nada errado. Se você chuta com o pé esquerdo, provavelmente é Goofy.</p>
+          </div>
+        </div>
+
+        <div class="tip-row">
+          <span class="tip-icon">💡</span>
+          <p>Não sabe qual é o seu? Peça alguém para te empurrar por trás de surpresa — o pé que você coloca na frente para não cair é o pé da frente na prancha.</p>
+        </div>
+      </article>
+
+      <!-- ===== CAP 2: EQUIPAMENTO ===== -->
+      <article id="equipamento" class="chapter">
+        <div class="chapter-header">
+          <span class="chapter-num">2</span>
+          <div>
+            <h2>Equipamento</h2>
+            <p class="chapter-sub">O que você precisa antes de entrar na água</p>
+          </div>
+        </div>
+
+        <div class="gear-grid">
+          <div class="gear-item">
+            <div class="gear-icon">🏄</div>
+            <h4>Prancha</h4>
+            <p>O tamanho varia com peso e altura. Pranchas maiores são mais estáveis — ideais para iniciantes.</p>
+          </div>
+          <div class="gear-item">
+            <div class="gear-icon">🦺</div>
+            <h4>Colete</h4>
+            <p>Obrigatório na pista. Além da segurança, ajuda a flutuar depois de uma queda.</p>
+          </div>
+          <div class="gear-item">
+            <div class="gear-icon">🪢</div>
+            <h4>Rope e Handle</h4>
+            <p>O cabo que liga você ao circuito. Segure firme com as duas mãos no começo.</p>
+          </div>
+          <div class="gear-item">
+            <div class="gear-icon">⛑️</div>
+            <h4>Capacete</h4>
+            <p>Recomendado no início. Obstáculos de cabeça não combinam com aprendizado.</p>
+          </div>
+          <div class="gear-item">
+            <div class="gear-icon">👕</div>
+            <h4>Lycra / Roupa</h4>
+            <p>Proteção contra arranhões e o sol. Roupa justa evita resistência na água.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== CAP 3: START ===== -->
+      <article id="start" class="chapter">
+        <div class="chapter-header">
+          <span class="chapter-num">3</span>
+          <div>
+            <h2>Primeiros passos &amp; Dock Start</h2>
+            <p class="chapter-sub">Da postura fora da água até sair na primeira tentativa</p>
+          </div>
+        </div>
+
+        <h3 class="section-title">Postura básica</h3>
+        <div class="steps-list">
+          <div class="step-item">
+            <span class="step-n">1</span>
+            <div>
+              <h4>Stance — posição dos pés</h4>
+              <p>Pés na largura dos ombros, joelhos levemente dobrados. Não trave os joelhos — eles são seu amortecedor.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-n">2</span>
+            <div>
+              <h4>Como segurar o handle</h4>
+              <p>Duas mãos, palmas para baixo, cotovelos próximos do corpo. Não puxa o cabo — deixa ele puxar você.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-n">3</span>
+            <div>
+              <h4>Posição no dock start</h4>
+              <p>Agachado, joelhos dobrados, prancha apontada pra frente, cabo esticado. Pronto pra sair.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="section-title">Dock Start — saindo da beira</h3>
+        <div class="checklist">
+          <div class="check ok">
+            <span class="ck-icon">✅</span>
+            <p>Agache fundo com joelhos dobrados antes do cabo puxar</p>
+          </div>
+          <div class="check ok">
+            <span class="ck-icon">✅</span>
+            <p>Deixa o cabo te puxar — não força o corpo pra frente</p>
+          </div>
+          <div class="check ok">
+            <span class="ck-icon">✅</span>
+            <p>Olha pra frente, não pra baixo nem pra prancha</p>
+          </div>
+          <div class="check ok">
+            <span class="ck-icon">✅</span>
+            <p>Primeiros metros: deixa a prancha plana na água, sem inclinar</p>
+          </div>
+          <div class="check no">
+            <span class="ck-icon">❌</span>
+            <p>Não tenta ficar em pé antes do cabo estar esticado</p>
+          </div>
+          <div class="check no">
+            <span class="ck-icon">❌</span>
+            <p>Não trava os joelhos — cai na primeira ondinha</p>
+          </div>
+        </div>
+
+        <h3 class="section-title">Primeiras voltas</h3>
+        <div class="info-block">
+          <p>Antes de pensar em obstáculo, o objetivo é completar voltas inteiras sem cair. Parece simples, não é.</p>
+        </div>
+        <div class="steps-list">
+          <div class="step-item">
+            <span class="step-n">💡</span>
+            <div>
+              <h4>Mantém o cabo tenso</h4>
+              <p>Se o cabo afrouxar, você perde velocidade e cai. Fique sempre na tensão certa — nem puxa, nem deixa folgar.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-n">💡</span>
+            <div>
+              <h4>Absorve as curvas com os joelhos</h4>
+              <p>Nas polias, o cabo muda de direção. Dobra os joelhos e deixa o corpo seguir — não resiste.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-n">💡</span>
+            <div>
+              <h4>Olha pro próximo ponto</h4>
+              <p>Sempre olha pra onde você vai chegar, não pra onde está. O corpo segue o olhar.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== CAP 4: PISTA ===== -->
+      <article id="pista" class="chapter">
+        <div class="chapter-header">
+          <span class="chapter-num">4</span>
+          <div>
+            <h2>A pista CBL</h2>
+            <p class="chapter-sub">Circuito fechado · 5 torres · sentido horário</p>
+          </div>
+        </div>
+
+        <p class="lead">Circuito fechado no sentido <strong>horário ↻</strong>, com 5 torres. Passe <strong>por fora das boias</strong> nas curvas — quanto mais próximo da boia, mais fechada a curva e mais difícil de controlar.</p>
+
+        <!-- MAPA SVG — fiel ao desenho do Paint, girado 90° para a esquerda
+             Orientação: dock start no topo, sentido horário descendo pela lateral esq
+             T1=topo-esq  T2=topo-dir  T3=meio-dir(ponta)  T4=base-dir  T5=base-esq
+             Reta principal = TOPO (T1→T2), dock start acima de T1
+             Sentido horário: T1→T2→T3→T4→T5→T1
+        -->
+        <div class="mapa-wrap">
+          <!--
+            GEOMETRIA baseada no mapa.png:
+            T1 = topo centro  (380,  80)  — ponta, acima das duas diagonais
+            T2 = meio esq     (155, 310)  — base das diagonais, esquerda
+            T3 = meio dir     (555, 310)  — base das diagonais, direita
+            T4 = base dir     (555, 570)
+            T5 = base esq     (155, 570)
+            Sentido horário: T1 → T3 → T4 → T5 → T2 → T1
+            Dock start: fora da pista, à esquerda de T2
+            Lateral esq (T2→T5, cima→baixo), cabo em x=155:
+              flat bar 1 — fora (x<155)
+              flat bar 2 — dentro (x>155)
+              kicker 1   — fora (x<155)
+              dock start — fora (x<155), mais abaixo
+              kicker 2   — dentro (x>155), mais abaixo
+            Lateral dir (T3→T4, cima→baixo), cabo em x=555:
+              rooftop  — fora (x>555)
+              transfer — dentro (x<555)
+              fibonat  — fora (x>555), mais abaixo
+            Incliner: fora da pista, abaixo da base, ponta ↘
+          -->
+          <svg viewBox="0 0 760 760" xmlns="http://www.w3.org/2000/svg" class="mapa-svg">
+
+            <!-- Fundo água -->
+            <rect width="760" height="720" fill="#d6eeff" rx="12"/>
+
+            <!-- CABO sentido horário: T1→T3→T4→T5→T2→T1 -->
+            <path d="M 380 170 L 555 310" stroke="#1a6fbb" stroke-width="3" stroke-dasharray="8 4" fill="none"/>
+            <path d="M 555 310 L 555 570" stroke="#1a6fbb" stroke-width="3" stroke-dasharray="8 4" fill="none"/>
+            <path d="M 555 570 L 155 570" stroke="#1a6fbb" stroke-width="3" stroke-dasharray="8 4" fill="none"/>
+            <path d="M 155 570 L 155 310" stroke="#1a6fbb" stroke-width="3" stroke-dasharray="8 4" fill="none"/>
+            <path d="M 155 310 L 380 170"  stroke="#1a6fbb" stroke-width="3" stroke-dasharray="8 4" fill="none"/>
+
+            <!-- Seta sentido horário no centro -->
+            <text x="368" y="445" text-anchor="middle" font-size="44" fill="#1a6fbb" opacity="0.13" font-weight="bold">↻</text>
+            <text x="368" y="482" text-anchor="middle" font-size="12" fill="#1a6fbb" opacity="0.35" font-weight="600">SENTIDO HORÁRIO</text>
+
+            <!-- ===== TORRES ===== -->
+            <!-- T1 base esq — dock start sai daqui -->
+            <circle cx="155" cy="570" r="15" fill="#ff6b35" stroke="white" stroke-width="3"/>
+            <text x="155" y="575" text-anchor="middle" font-size="11" fill="white" font-weight="bold">1</text>
+            <text x="108" y="574" text-anchor="middle" font-size="9" fill="#c0392b" font-weight="600">↙ por fora</text>
+
+            <!-- T2 meio esq -->
+            <circle cx="155" cy="310" r="15" fill="#ff6b35" stroke="white" stroke-width="3"/>
+            <text x="155" y="315" text-anchor="middle" font-size="11" fill="white" font-weight="bold">2</text>
+            <text x="108" y="314" text-anchor="middle" font-size="9" fill="#c0392b" font-weight="600">← por fora</text>
+
+            <!-- T3 topo centro -->
+            <circle cx="380" cy="170" r="15" fill="#ff6b35" stroke="white" stroke-width="3"/>
+            <text x="380" y="175" text-anchor="middle" font-size="11" fill="white" font-weight="bold">3</text>
+            <text x="380" y="147" text-anchor="middle" font-size="9" fill="#c0392b" font-weight="600">↑ por fora</text>
+
+            <!-- T4 meio dir -->
+            <circle cx="555" cy="310" r="15" fill="#ff6b35" stroke="white" stroke-width="3"/>
+            <text x="555" y="315" text-anchor="middle" font-size="11" fill="white" font-weight="bold">4</text>
+            <text x="602" y="314" text-anchor="middle" font-size="9" fill="#c0392b" font-weight="600">por fora →</text>
+
+            <!-- T5 base dir -->
+            <circle cx="555" cy="570" r="15" fill="#ff6b35" stroke="white" stroke-width="3"/>
+            <text x="555" y="575" text-anchor="middle" font-size="11" fill="white" font-weight="bold">5</text>
+            <text x="602" y="574" text-anchor="middle" font-size="9" fill="#c0392b" font-weight="600">por fora ↘</text>
+
+            <!-- ===== LATERAL ESQUERDA (T2→T5, de cima pra baixo) cabo x=155 ===== -->
+            <!-- fora = esquerda (x<155) / dentro = direita (x>155) -->
+
+            <!-- FLAT BAR 1 — fora (esq), topo da lateral -->
+            <rect x="98" y="340" width="10" height="55" rx="3" fill="#8e44ad" stroke="white" stroke-width="1.5"/>
+            <text x="90" y="362" text-anchor="end" font-size="9" fill="#8e44ad" font-weight="700">FLAT</text>
+            <text x="90" y="374" text-anchor="end" font-size="9" fill="#8e44ad" font-weight="700">BAR 1</text>
+
+            <!-- FLAT BAR 2 — dentro (dir), logo abaixo da FB1 -->
+            <rect x="168" y="375" width="10" height="55" rx="3" fill="#8e44ad" stroke="white" stroke-width="1.5"/>
+            <text x="184" y="397" font-size="9" fill="#8e44ad" font-weight="700">FLAT</text>
+            <text x="184" y="409" font-size="9" fill="#8e44ad" font-weight="700">BAR 2</text>
+
+            <!-- KICKER 1 — fora (esq), abaixo das flat bars -->
+            <rect x="102" y="448" width="34" height="26" rx="4" fill="#e67e22" stroke="white" stroke-width="1.5"/>
+            <text x="96" y="444" text-anchor="end" font-size="9" fill="#e67e22" font-weight="700">KICKER 1</text>
+
+            <!-- DOCK START — fora (esq), abaixo do kicker 1 -->
+            <rect x="18" y="490" width="90" height="26" rx="5" fill="#1a2e44" stroke="white" stroke-width="1.5"/>
+            <text x="63" y="508" text-anchor="middle" font-size="10" fill="white" font-weight="bold">DOCK START</text>
+            <!-- seta indicando saída para cima (diagonal T2→T1) -->
+            <line x1="130" y1="503" x2="155" y2="490" stroke="#1a6fbb" stroke-width="1.5" stroke-dasharray="4 2" opacity="0.6"/>
+            <text x="175" y="478" font-size="9" fill="#1a6fbb" opacity="0.7">↗ saída</text>
+
+            <!-- KICKER 2 — dentro (dir), abaixo do dock start -->
+            <rect x="168" y="492" width="34" height="26" rx="4" fill="#e67e22" stroke="white" stroke-width="1.5"/>
+            <text x="208" y="506" font-size="9" fill="#e67e22" font-weight="700">KICKER 2</text>
+
+            <!-- ===== LATERAL DIREITA (T3→T4, de cima pra baixo) cabo x=555 ===== -->
+            <!-- fora = direita (x>555) / dentro = esquerda (x<555) -->
+
+            <!-- ROOFTOP — fora (dir), topo da lateral -->
+            <rect x="568" y="335" width="26" height="85" rx="4" fill="#2c3e50" stroke="white" stroke-width="1.5"/>
+            <text x="600" y="372" font-size="9" fill="#2c3e50" font-weight="700">ROOF</text>
+            <text x="600" y="384" font-size="9" fill="#2c3e50" font-weight="700">TOP</text>
+            <text x="600" y="396" font-size="9" fill="#9a0000">avanç</text>
+
+            <!-- TRANSFER — dentro (esq), meio da lateral -->
+            <rect x="482" y="405" width="10" height="85" rx="3" fill="#16a085" stroke="white" stroke-width="1.5"/>
+            <text x="474" y="442" text-anchor="end" font-size="9" fill="#16a085" font-weight="700">TRANS</text>
+            <text x="474" y="454" text-anchor="end" font-size="9" fill="#16a085" font-weight="700">FER</text>
+
+            <!-- FIBONAT — fora (dir), abaixo do rooftop -->
+            <rect x="568" y="455" width="26" height="60" rx="3" fill="#c0392b" stroke="white" stroke-width="1.5"/>
+            <text x="600" y="480" font-size="9" fill="#c0392b" font-weight="700">FIBO</text>
+            <text x="600" y="492" font-size="9" fill="#c0392b" font-weight="700">NAT</text>
+
+            <!-- ===== INCLINER — abaixo da base, entre T1(esq) e T5(dir), ponta ↘ ===== -->
+            <!-- No mapa.png: logo abaixo da reta base, deslocado para direita do centro, ponta aponta ↘ -->
+            <polygon points="290,598 340,598 310,635" fill="#2ecc71" stroke="white" stroke-width="1.5"/>
+            <text x="315" y="655" text-anchor="middle" font-size="10" fill="#1a6fbb" font-weight="700">INCLINER</text>
+            <text x="315" y="667" text-anchor="middle" font-size="9" fill="#2d7a2d">iniciante</text>
+
+            <!-- ===== LEGENDA ===== -->
+            <rect x="10" y="678" width="740" height="66" rx="8" fill="white" opacity="0.88"/>
+
+            <circle cx="30"  cy="698" r="7" fill="#ff6b35"/>
+            <text x="43"  y="702" font-size="10" fill="#1a2e44" font-weight="600">Torre</text>
+
+            <rect x="96"  y="691" width="10" height="22" rx="2" fill="#8e44ad"/>
+            <text x="112" y="702" font-size="10" fill="#1a2e44" font-weight="600">Flat Bar</text>
+
+            <rect x="190" y="692" width="22" height="16" rx="2" fill="#e67e22"/>
+            <text x="218" y="702" font-size="10" fill="#1a2e44" font-weight="600">Kicker</text>
+
+            <rect x="278" y="691" width="10" height="22" rx="2" fill="#16a085"/>
+            <text x="294" y="702" font-size="10" fill="#1a2e44" font-weight="600">Transfer</text>
+
+            <rect x="376" y="692" width="18" height="16" rx="2" fill="#2c3e50"/>
+            <text x="400" y="702" font-size="10" fill="#1a2e44" font-weight="600">Rooftop</text>
+
+            <rect x="470" y="692" width="18" height="16" rx="2" fill="#c0392b"/>
+            <text x="494" y="702" font-size="10" fill="#1a2e44" font-weight="600">Fibonat</text>
+
+            <polygon points="566,702 560,714 572,714" fill="#2ecc71" stroke="white" stroke-width="1"/>
+            <text x="580" y="708" font-size="10" fill="#1a2e44" font-weight="600">Incliner</text>
+
+            <line x1="10"  y1="720" x2="750" y2="720" stroke="#c8e1f7" stroke-width="1"/>
+            <line x1="18"  y1="733" x2="52"  y2="733" stroke="#1a6fbb" stroke-width="2" stroke-dasharray="6 3"/>
+            <text x="60" y="737" font-size="10" fill="#1a2e44">Cabo — sentido ↻ horário. Passe sempre por fora das boias laranjas nas curvas.</text>
+
+          </svg>
+        </div>
+
+        <div class="boia-dica">
+          <span class="boia-icon">🟠</span>
+          <div>
+            <strong>Boias laranjas = torres de cabo.</strong> Sempre passe <em>por fora</em> delas nas curvas — a boia fica entre você e a margem. Quanto mais próximo da boia, mais fechada a curva e mais difícil de equilibrar.
+          </div>
+        </div>
+
+        <!-- Obstáculos por nível -->
+        <h3 class="section-title">Obstáculos por nível</h3>
+        <div class="obs-grid">
+          <div class="obs-item">
+            <div class="ob-header">
+              <span class="ob-nome">Dock Start</span>
+              <span class="badge">Entrada</span>
+            </div>
+            <p>Ponto de saída. Agache, espera o cabo esticar e deixa ele te puxar.</p>
+          </div>
+          <div class="obs-item">
+            <div class="ob-header">
+              <span class="ob-nome">Incliner</span>
+              <span class="badge iniciante-badge">Iniciante</span>
+            </div>
+            <p>Estrutura triangular com corrimão na lateral esquerda, diagonal para fora. Entrada com cavada reta no rumo do obstáculo. Mais seguro passar de board — a prancha toda apoiada dá mais margem de erro do que um 50-50 no tubo.</p>
+          </div>
+          <div class="obs-item">
+            <div class="ob-header">
+              <span class="ob-nome">Flat Bar (×2)</span>
+              <span class="badge iniciante-badge">Iniciante</span>
+            </div>
+            <p>Slide reto. Cavada progressiva bem leve partindo de baixo do cabo, entra neutro em cima. Solte uma mão ao entrar — alinha o corpo e evita rotação dos ombros.</p>
+          </div>
+          <div class="obs-item">
+            <div class="ob-header">
+              <span class="ob-nome">Kicker (×2)</span>
+              <span class="badge medio-badge">Iniciante / Médio</span>
+            </div>
+            <p>Rampa de salto. Pequena cavada heelside antes pra ganhar velocidade, neutro na subida. Solte uma mão ao subir — mantém os ombros alinhados.</p>
+          </div>
+          <div class="obs-item">
+            <div class="ob-header">
+              <span class="ob-nome">Jump / Olie</span>
+              <span class="badge medio-badge">Iniciante / Médio</span>
+            </div>
+            <p>Obstáculo na ponta direita (torre 3). Serve para treinar olie e saltos simples passando por cima.</p>
+          </div>
+          <div class="obs-item">
+            <div class="ob-header">
+              <span class="ob-nome">Transfer</span>
+              <span class="badge medio-badge">Médio</span>
+            </div>
+            <p>Obstáculo atravessado. Exige timing na abordagem — entra no ângulo certo ou escorrega pra fora.</p>
+          </div>
+          <div class="obs-item">
+            <div class="ob-header">
+              <span class="ob-nome">Fibonat</span>
+              <span class="badge medio-badge">Médio</span>
+            </div>
+            <p>Corrimão curvo. Bom pra treinar BS slides. Entra com o ombro da frente apontado pro obstáculo.</p>
+          </div>
+          <div class="obs-item">
+            <div class="ob-header">
+              <span class="ob-nome">Rooftop</span>
+              <span class="badge avancado-badge">Avançado</span>
+            </div>
+            <p>Telhado. Não tente antes de estar confortável nos outros obstáculos.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== CAP 5: TÉCNICA ===== -->
+      <article id="tecnica" class="chapter">
+        <div class="chapter-header">
+          <span class="chapter-num">5</span>
+          <div>
+            <h2>Técnica</h2>
+            <p class="chapter-sub">Curvas, cavadas e entrada em obstáculos</p>
+          </div>
+        </div>
+
+        <p class="lead">No CBL o circuito é horário. Regular e Goofy têm abordagens diferentes nas curvas.</p>
+
+        <div class="two-cols stance-técnica">
+          <div class="stance-card regular">
+            <h4>🦶 Regular — pé esquerdo na frente</h4>
+            <ul>
+              <li><strong>Curva abre (esquerda):</strong> calcanhar — heelside</li>
+              <li><strong>Curva fecha (direita):</strong> ponta dos pés — toeside</li>
+              <li>Kicker do topo: abordagem heelside</li>
+              <li>Lateral esquerda favorece abordagem natural</li>
+            </ul>
+          </div>
+          <div class="stance-card goofy">
+            <h4>🦶 Goofy — pé direito na frente</h4>
+            <ul>
+              <li><strong>Curva abre (direita):</strong> ponta dos pés — toeside</li>
+              <li><strong>Curva fecha (esquerda):</strong> calcanhar — heelside</li>
+              <li>Kicker do topo: abordagem toeside</li>
+              <li>Flat bars em abordagem backside</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="section-title">Cavada por situação</h3>
+        <div class="tips-col">
+          <div class="tip-row">
+            <span class="tip-icon">🌊</span>
+            <div>
+              <strong>Curvas normais:</strong>
+              <p>Cavada suave, joelhos dobrados absorvendo — não força, deixa o cabo trabalhar.</p>
+            </div>
+          </div>
+          <div class="tip-row">
+            <span class="tip-icon">🎯</span>
+            <div>
+              <strong>Antes de obstáculo:</strong>
+              <p>Solta a cavada uns 5 metros antes e entra neutro em cima. Cavadas fortes são para riders mais experientes.</p>
+            </div>
+          </div>
+          <div class="tip-row">
+            <span class="tip-icon">📐</span>
+            <div>
+              <strong>Incliner:</strong>
+              <p>Praticamente não cava — só direciona a prancha, o cabo já te leva por cima.</p>
+            </div>
+          </div>
+          <div class="tip-row">
+            <span class="tip-icon">🚀</span>
+            <div>
+              <strong>Kicker:</strong>
+              <p>Pequena cavada heelside antes pra ganhar velocidade, neutro na subida.</p>
+            </div>
+          </div>
+          <div class="tip-row">
+            <span class="tip-icon">➡️</span>
+            <div>
+              <strong>Flat bar:</strong>
+              <p>Cavada progressiva bem leve, partindo sempre de baixo do cabo. Entra neutro em cima, sem cavar. A posição debaixo do cabo é a referência fixa para sempre chegar igual.</p>
+            </div>
+          </div>
+          <div class="tip-row">
+            <span class="tip-icon">🤚</span>
+            <div>
+              <strong>Uma mão no obstáculo:</strong>
+              <p>Solte uma mão do handle ao entrar — alinha o corpo para a margem, evita que os ombros girem com o cabo e facilita buscar equilíbrio com os joelhos. Com as duas mãos os ombros são puxados para frente forçando rotação e desequilíbrio.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== CAP 6: SEGURANÇA ===== -->
+      <article id="seguranca" class="chapter">
+        <div class="chapter-header">
+          <span class="chapter-num">6</span>
+          <div>
+            <h2>Segurança</h2>
+            <p class="chapter-sub">Regras que protegem você e quem está na pista</p>
+          </div>
+        </div>
+
+        <div class="safety-grid">
+          <div class="safety-item">
+            <span class="safety-icon">↘️</span>
+            <div>
+              <h4>Como cair</h4>
+              <p>Caia de lado, nunca de frente — protege o rosto e os joelhos.</p>
+            </div>
+          </div>
+          <div class="safety-item">
+            <span class="safety-icon">🏊</span>
+            <div>
+              <h4>Cabo vindo na sua direção</h4>
+              <p>Se caiu e tem alguém vindo: afunde a cabeça dentro da água — não fique na superfície esperando.</p>
+            </div>
+          </div>
+          <div class="safety-item">
+            <span class="safety-icon">👀</span>
+            <div>
+              <h4>Antes do kicker</h4>
+              <p>Olha atrás do obstáculo — se alguém caiu lá, não entra. Espera a pista limpar.</p>
+            </div>
+          </div>
+          <div class="safety-item">
+            <span class="safety-icon">⏳</span>
+            <div>
+              <h4>Depois de cair</h4>
+              <p>Fique na lateral, nunca no meio do percurso. Espera o cabo afundar antes de nadar de volta ao deck.</p>
+            </div>
+          </div>
+          <div class="safety-item">
+            <span class="safety-icon">🚦</span>
+            <div>
+              <h4>Passando na frente do dock start</h4>
+              <p>Se alguém está saindo: vá para o kicker se não estiver marolado, e evite a flat bar — o tranco de quem inicia pode folgar o cabo e te desestabilizar em cima do obstáculo.</p>
+            </div>
+          </div>
+          <div class="safety-item">
+            <span class="safety-icon">🦶</span>
+            <div>
+              <h4>Prancha reta nas curvas</h4>
+              <p>Nas curvas use calcanhar ou ponta do pé — manter a prancha reta pode te estilinguar pelo cabo ou te fazer bater de nuca (Regular) ou de cara (Goofy).</p>
+            </div>
+          </div>
+          <div class="safety-item">
+            <span class="safety-icon">🎯</span>
+            <div>
+              <h4>Na dúvida num obstáculo</h4>
+              <p>Primeira vez sem trick — só passa por cima. Você aprende o obstáculo antes de tentar qualquer manobra.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== CAP 7: CANAIS ===== -->
+      <article id="canais" class="chapter">
+        <div class="chapter-header">
+          <span class="chapter-num">7</span>
+          <div>
+            <h2>Para aprender mais</h2>
+            <p class="chapter-sub">Canais de wakeboard para complementar o aprendizado</p>
+          </div>
+        </div>
+
+        <div class="canais-list">
+          <a class="canal-card" href="https://www.youtube.com/watch?v=15KZ-swzWE8&list=PLI5Vcra_PrsWc5NLL2FpJEGcDaA4E3cNR" target="_blank" rel="noopener">
+            <div class="canal-logo yt">▶</div>
+            <div>
+              <h4>CBL</h4>
+              <p>Playlist oficial para iniciantes — feita pelo próprio CBL 🇧🇷</p>
+            </div>
+          </a>
+          <a class="canal-card" href="https://www.youtube.com/@JuliaRick" target="_blank" rel="noopener">
+            <div class="canal-logo yt">▶</div>
+            <div>
+              <h4>Julia Rick</h4>
+              <p>Wakeboarder brasileira — dicas, tricks e riding</p>
+            </div>
+          </a>
+          <a class="canal-card" href="https://www.youtube.com/@ThePeacockBrothers" target="_blank" rel="noopener">
+            <div class="canal-logo yt">▶</div>
+            <div>
+              <h4>The Peacock Brothers</h4>
+              <p>Conteúdo internacional de wakeboard</p>
+            </div>
+          </a>
+          <a class="canal-card" href="https://www.youtube.com/@VictorSalmonS" target="_blank" rel="noopener">
+            <div class="canal-logo yt">▶</div>
+            <div>
+              <h4>Victor Salmon</h4>
+              <p>Wakeboarder internacional — tricks e riding</p>
+            </div>
+          </a>
+          <a class="canal-card" href="https://www.youtube.com/@jboneill" target="_blank" rel="noopener">
+            <div class="canal-logo yt">▶</div>
+            <div>
+              <h4>JB O'Neill</h4>
+              <p>Wakeboarder internacional — nível de referência</p>
+            </div>
+          </a>
+        </div>
+      </article>
+
+    </main>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>Canibal Wake Crew — EST. 2026</p>
+      <p class="footer-sub">Feito por quem aprendeu lá dentro 🤙 · Novembro 2026</p>
+    </div>
+  </footer>
+
+  <script>
+    // Sumário mobile toggle
+    function toggleToc() {
+      const toc = document.getElementById('toc');
+      const btn = document.querySelector('.toc-toggle');
+      const open = toc.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    }
+
+    // Fecha o toc ao clicar num link (mobile)
+    document.querySelectorAll('.toc-link').forEach(link => {
+      link.addEventListener('click', () => {
+        const toc = document.getElementById('toc');
+        if (window.innerWidth < 900) {
+          toc.classList.remove('open');
+          document.querySelector('.toc-toggle').setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+
+    // Destaca o link ativo no sumário conforme scroll
+    const chapters = document.querySelectorAll('.chapter');
+    const tocLinks = document.querySelectorAll('.toc-link');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          tocLinks.forEach(l => l.classList.remove('active'));
+          const active = document.querySelector(`.toc-link[href="#${entry.target.id}"]`);
+          if (active) active.classList.add('active');
+        }
+      });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+
+    chapters.forEach(ch => observer.observe(ch));
+  </script>
+
+</body>
+</html>
