@@ -761,15 +761,13 @@
                   stroke="#27ae60" stroke-width="2.5" fill="none"
                   marker-end="url(#seta-verde)"/>
 
-            <!-- 2. Cavada progressiva: começa em (190,280), quase reta por um tempo,
-                 abre suavemente só no final em direção ao kicker em (130,170)
-                 Ponto de controle próximo ao cabo e bem acima do início = abertura tardia -->
-            <path d="M 190 280 Q 188 210 130 170"
+            <!-- 2. Cavada: linha reta do cabo direto ao centro do kicker -->
+            <path d="M 190 280 L 130 148"
                   stroke="#e67e22" stroke-width="2.5" fill="none" stroke-dasharray="6 3"
                   marker-end="url(#seta-laranja)"/>
 
-            <!-- 3. Entrada neutra no kicker (130,170) → topo do kicker (130,150) -->
-            <path d="M 130 170 L 130 150"
+            <!-- 3. Entrada neutra no kicker -->
+            <path d="M 130 148 L 130 124"
                   stroke="#27ae60" stroke-width="2.5" fill="none"
                   marker-end="url(#seta-verde)"/>
 
@@ -793,9 +791,9 @@
             <text x="253" y="298" text-anchor="middle" font-size="9"  fill="#9a6800">Goofy → ponta dos pés</text>
 
             <!-- Ponto solta cavada / entra neutro -->
-            <circle cx="130" cy="170" r="5" fill="#27ae60" stroke="white" stroke-width="2"/>
-            <text x="138" y="167" font-size="10" fill="#27ae60" font-weight="700">solta cavada</text>
-            <text x="138" y="179" font-size="9"  fill="#2d7a2d">entra neutro</text>
+            <circle cx="130" cy="148" r="5" fill="#27ae60" stroke="white" stroke-width="2"/>
+            <text x="138" y="145" font-size="10" fill="#27ae60" font-weight="700">solta cavada</text>
+            <text x="138" y="157" font-size="9"  fill="#2d7a2d">entra neutro</text>
 
             <!-- ── KICKER 1 ─────────────────────────────────────────── -->
             <!-- Obstáculo vertical (rider sobe, kicker é uma rampa) -->
